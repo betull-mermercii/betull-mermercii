@@ -11,7 +11,7 @@ Konya Teknik Üniversitesi'nde Bilgisayar Mühendisliği öğrencisiyim. Siber g
 
 ## 🛠️ Bildiklerim
 
-- **Diller:** Python, C, SQL, Dart
+- **Diller:** C, Python, Java, SQL, Dart, Flutter
 - **Sistemler:** Linux, Windows (komut satırı)
 - **Temel konular:** İşletim sistemleri, bilgisayar mimarisi
 - **Diğer:** Flutter (temel), yapay zeka araçları
