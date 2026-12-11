@@ -28,4 +28,4 @@ Konya Teknik Üniversitesi'nde Bilgisayar Mühendisliği öğrencisiyim. Siber g
 
 ## 📫 İletişim
 
-- [LinkedIn](https://www.linkedin.com/in/betülmermerci-926951356)
+- [LinkedIn](https://www.linkedin.com/in/bet%C3%BCl-mermerci-926951356/)
